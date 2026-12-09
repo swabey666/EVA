@@ -1,2 +1,2 @@
-vers_number = 105
-vers_name = 3.2
+vers_number = 106
+vers_name = 3.3
